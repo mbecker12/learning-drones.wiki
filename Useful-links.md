@@ -13,5 +13,6 @@ Weight Agnostic Networks (Thanks to Constantin Lehmann [inovex GmbH] for that id
 
 https://arxiv.org/abs/1906.04358
 https://weightagnostic.github.io/
+https://github.com/google/brain-tokyo-workshop
 https://towardsdatascience.com/weight-agnostic-neural-networks-fce8120ee829
 https://ai.googleblog.com/2019/08/exploring-weight-agnostic-neural.html
